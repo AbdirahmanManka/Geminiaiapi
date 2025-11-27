@@ -1,0 +1,5 @@
+{
+  "name": "Islamic Quiz AI",
+  "description": "A respectful, AI-powered Islamic quiz application featuring dynamic question generation, instant grading, and educational explanations using Gemini.",
+  "requestFramePermissions": []
+}
